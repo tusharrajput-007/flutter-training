@@ -1,7 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 // All colours and text styles live here, so changing one value here
-// updates every place that uses it 
+// updates every place that uses it
 
 const kBackgroundColour = Color(0xFF303030);
 const kAppBarColour = Color(0xFF424242);

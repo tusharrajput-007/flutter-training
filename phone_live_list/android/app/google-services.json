@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1047466404213",
+    "firebase_url": "https://phone-live-list-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "phone-live-list",
+    "storage_bucket": "phone-live-list.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1047466404213:android:becc1ceeefcff7b9c74b3c",
+        "android_client_info": {
+          "package_name": "com.velsof.phone_live_list"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwgPJHm0nnARI69bvWnVnWF6rpETXFMZM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
